@@ -1,0 +1,13 @@
+include ccf-agent.example.json
+include CONTRIBUTING.md
+include README.en.md
+include CHANGELOG.md
+include .editorconfig
+include .gitattributes
+include .gitignore
+recursive-include docs *.md
+recursive-include docs *.png
+recursive-include docs *.svg
+recursive-include tools *.py
+recursive-include .github *.md *.yml
+recursive-include ccf_agent/web *.html *.css *.js

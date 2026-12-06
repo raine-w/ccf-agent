@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="research-token" content="__SESSION_TOKEN__"><meta name="theme-color" content="#171717">
+  <title>ccf-agent · 计算机科研工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23222222'/%3E%3Cpath d='m15 13-7 7 7 7m10-14 7 7-7 7' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#view">跳到工作区</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/#overview"><span class="brand-symbol">&lt;·&gt;</span><span>ccf-agent<small>COMPUTER SCIENCE RESEARCH</small></span></a>
+    <div class="workspace-caption">WORKSPACE <span>个人工作空间</span></div>
+    <div class="project-switch"><label class="sr-only" for="project-select">当前科研项目</label><select id="project-select"><option value="">选择科研项目</option></select><button class="icon-button" data-action="new-project" aria-label="新建项目" title="新建项目">＋</button></div>
+    <div class="nav-caption">研究工作台</div><nav id="navigation" aria-label="主要导航"></nav>
+    <div class="sidebar-tip"><span>✦</span><strong>让每个结论都有出处</strong><p>从一个研究问题，到下一次发现。</p><button data-action="go" data-page="reader">开始一次阅读 ↗</button></div>
+    <div class="sidebar-bottom"><span class="local-light"></span><div>本地优先<small>文件与笔记由你掌握</small></div><span class="version">v0.2</span></div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar"><div class="breadcrumb"><button class="icon-button mobile-toggle" data-action="toggle-nav" aria-label="切换导航">☰</button><span>工作空间</span><span class="slash">/</span><strong id="breadcrumb">项目概览</strong></div><div class="topbar-right"><form id="global-search-form"><span id="search-icon"></span><input id="global-search" placeholder="搜索项目文献…" aria-label="搜索项目文献"><kbd>Ctrl K</kbd></form><button class="icon-button job-toggle" data-action="jobs" aria-label="查看后台任务"><span id="jobs-icon"></span><span id="job-badge" hidden></span></button><span class="avatar">C</span></div></header>
+    <main id="view" tabindex="-1"><div class="boot-state"><span class="spinner"></span>正在打开科研工作台…</div></main>
+    <footer class="app-footer"><span><span class="local-light"></span>你的研究，保存在自己的工作空间</span><span>ccf-agent · Open source research companion</span></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal"><div id="modal-content"></div><p id="modal-error" role="alert" hidden></p></dialog>
+</body>
+</html>

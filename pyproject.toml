@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccf-agent"
+version = "0.2.0"
+description = "Computer science research workspace for papers, evidence, reproduction and project notes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "ccf-agent contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5,<8"]
+test-ui = ["playwright>=1.50,<2"]
+dev = ["build>=1.2,<2", "PyYAML>=6,<7"]
+
+[project.scripts]
+ccf-agent = "ccf_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ccf_agent*"]
+
+[tool.setuptools.package-data]
+ccf_agent = ["web/*.html", "web/*.css", "web/*.js"]

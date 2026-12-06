@@ -1,0 +1,30 @@
+name: Bug report / 问题报告
+description: Report a reproducible problem in a research workflow.
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 发生了什么 / What happened?
+      description: Describe the actual and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: Prefer a synthetic document or a minimal example.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境 / Environment
+      placeholder: OS, Python version, ccf-agent version, browser
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志 / Relevant logs
+      description: Remove API keys and private research content before posting.
+      render: text

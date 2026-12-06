@@ -1,0 +1,17 @@
+{
+  "vault": "./vault",
+  "zotero": {
+    "mode": "local",
+    "base_url": "http://127.0.0.1:23119/api",
+    "library_type": "users",
+    "library_id": "0",
+    "api_key_env": "ZOTERO_API_KEY"
+  },
+  "llm": {
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "",
+    "api_key_env": "CCF_AGENT_API_KEY",
+    "context_chars": 24000,
+    "timeout": 180
+  }
+}

@@ -1,0 +1,17 @@
+name: Feature request / 功能建议
+description: Propose an improvement to a computer science research workflow.
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: 科研使用场景 / Research workflow
+      description: What task are you trying to complete, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的行为 / Proposed behavior
+      description: Describe a concrete result and any alternatives you considered.
+    validations:
+      required: true
