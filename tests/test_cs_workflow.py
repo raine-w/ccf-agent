@@ -142,7 +142,8 @@ class CSWorkflowTest(WorkspaceCase):
         path = self.root/'fixture.pdf'
         make_pdf(path)
         paper = self.agent.import_file(self.project['id'],str(path))
-        self.assertEqual(self.agent.document_file(self.project['id'],paper['id']),path)
+        # Windows runners may spell the same temp directory as RUNNER~1 or runneradmin.
+        self.assertTrue(self.agent.document_file(self.project['id'],paper['id']).samefile(path))
         other = self.agent.create_project('Other','Question')
         with self.assertRaises(ResearchError):
             self.agent.document_file(other['id'],paper['id'])
